@@ -45,6 +45,11 @@ HITSS.categories.push({
       title: "Dotación y Reporte de Ausentismo",
       desc:  "Dotación y seguimiento de ausentismo, actualizado al D-1.",
       url:   "https://app.powerbi.com/view?r=eyJrIjoiODNkOTg4MDgtZWFlZS00NmM0LTk4YTYtMDQ0MzcxNmJkNDZkIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+    },
+    {
+      title: "AMX – Materiales ODN",
+      desc:  "Tickets por SOT, atención, rechazos y ocupación de materiales y ODN.",
+      url:   "https://app.powerbi.com/view?r=eyJrIjoiNGNhOTRlMjUtMGFkNC00NjI3LTgwOTktMzI2YTZmOGUxODhkIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
     }
   ]
 });
