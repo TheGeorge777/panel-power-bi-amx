@@ -34,7 +34,7 @@ HITSS.categories.push({
     {
       title: "Back Office Fija",
       desc:  "Operación de Back Office Fija del día.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiZThhMzY4MjEtZTU5MS00YzFjLWE4OGMtYmI1NWFiOWJlMzgyIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   "https://app.powerbi.com/view?r=eyJrIjoiNWIxN2YzNDctZThmZS00YjBhLWI5YjMtMDA1NWUzMjA5YmJmIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
     },
     {
       title: "Fallas – Corte en línea",
